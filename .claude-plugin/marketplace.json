@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "maqtai",
+  "description": "The MaqtAi plugin for Claude: make short narrated videos from a chat.",
+  "owner": {
+    "name": "MaqtAi",
+    "url": "https://maqtai.com"
+  },
+  "plugins": [
+    {
+      "name": "maqtai",
+      "description": "Make short narrated videos for TikTok, Reels, Shorts and YouTube from a chat. Needs a paid MaqtAi plan.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
