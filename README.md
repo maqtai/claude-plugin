@@ -1,5 +1,7 @@
 # MaqtAi for Claude
 
+![MaqtAi for Claude: ask Claude, get a finished video](assets/hero.jpg)
+
 You have the idea. What you do not have is the time to write a script, find
 pictures, record a voice-over and fix captions. With MaqtAi in Claude, you
 describe the video in a chat and say yes to the price. A few minutes later you
