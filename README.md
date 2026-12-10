@@ -90,13 +90,16 @@ In Claude Code, add this repository as a marketplace and install the plugin:
 /plugin install maqtai@maqtai
 ```
 
-Then sign in:
+If Claude Code asks you to run `/reload-plugins`, run it. You do not need to
+restart Claude Code.
+
+Then sign in. You need a MaqtAi account on a paid plan.
 
 1. Run `/mcp` and choose the MaqtAi server (`plugin:maqtai:maqtai`).
-2. Choose **Authenticate**. A MaqtAi page opens in your browser.
-3. Sign in to MaqtAi. Check the workspace name and your credit balance. If it
-   is the wrong workspace, press **Cancel**, switch the workspace in the MaqtAi
-   app, and connect again.
+2. Choose **Authenticate** (or **Re-authenticate**, if Claude Code shows it).
+   A MaqtAi page opens in your browser.
+3. Sign in to MaqtAi. Check the workspace and your credit balance. If you have
+   more than one workspace, choose one in the **Workspace** list.
 4. Press **Allow**.
 
 Now ask Claude for a video, for example: "Make a 30 second vertical video in
@@ -114,12 +117,20 @@ When you use it, Claude sends your requests (topics, scripts and your choices)
 to MaqtAi, with the sign-in token that you approved. The token works only for
 the MaqtAi tools and only for the workspace that you approved.
 
-To stop, run `/plugin uninstall maqtai@maqtai`. To end the sign-in at once,
-change your password in MaqtAi **Settings**. If you sign in with Google, sign
-out of MaqtAi, then press **Forgot password?** on the sign-in page. This also signs you out of MaqtAi on all your devices
-and all your assistants. If you do neither,
-the connection ends by itself 90 days after you press **Allow**. Then you sign
-in again.
+To stop Claude Code from using MaqtAi, open **Settings** in MaqtAi and go to
+**Connected assistants**. Each row is one connection to one workspace. On the
+row that you want to end, press **Disconnect**. Then press **Disconnect** again
+in the box that opens. Do this for each connection that you want to end. The
+connection ends at once. Claude Code can no longer make
+videos in that workspace or see its videos and credits. To use it again,
+follow the sign-in steps above.
+
+To remove the plugin too, run `/plugin uninstall maqtai@maqtai`. This alone does
+not end the connection in MaqtAi.
+
+A connection also ends when you change or reset your MaqtAi password, and 90
+days after you press **Allow**. To use MaqtAi again after that, follow the
+sign-in steps above.
 
 ## Costs
 
