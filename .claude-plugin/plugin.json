@@ -2,7 +2,7 @@
   "name": "maqtai",
   "displayName": "MaqtAi",
   "version": "1.0.0",
-  "description": "Make short narrated videos for TikTok, Reels, Shorts and YouTube from a chat. Claude drafts the script, shows the credit price, and renders only after you agree. Needs a paid MaqtAi plan.",
+  "description": "Turn an idea into a finished short video from a chat: script, pictures, voice-over and word-by-word captions, ready for TikTok, Reels, Shorts and YouTube. See every scene free, get the price first, post only when you say yes. Needs a paid MaqtAi plan.",
   "author": {
     "name": "MaqtAi",
     "email": "info@maqtai.com",
@@ -11,5 +11,13 @@
   "homepage": "https://maqtai.com",
   "repository": "https://github.com/maqtai/claude-plugin",
   "license": "MIT",
-  "keywords": ["video", "tiktok", "reels", "shorts", "youtube", "arabic", "content-creation"]
+  "keywords": [
+    "video",
+    "tiktok",
+    "reels",
+    "shorts",
+    "youtube",
+    "arabic",
+    "content-creation"
+  ]
 }

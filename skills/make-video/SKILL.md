@@ -56,3 +56,5 @@ rewrite their idea into your own.
 - `list_videos`, `get_stats`, `list_clones`, `list_series`, `create_episode`,
   `get_autopilot` and `set_autopilot` do what their names say. Each tool's own
   description has the details.
+- `create_episode` makes a draft only. The person opens the show link and
+  starts the render in the app.

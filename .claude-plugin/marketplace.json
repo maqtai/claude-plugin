@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "maqtai",
-      "description": "Make short narrated videos for TikTok, Reels, Shorts and YouTube from a chat. Needs a paid MaqtAi plan.",
+      "description": "Turn an idea into a finished short video from a chat: script, pictures, voice-over and word-by-word captions, ready for TikTok, Reels, Shorts and YouTube. See every scene free, get the price first, post only when you say yes. Needs a paid MaqtAi plan.",
       "source": "./",
       "category": "productivity"
     }
